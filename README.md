@@ -12,14 +12,14 @@
 ---
 
 <p align="left">
-  💻 Desenvolvimento de sites, sistemas e soluções digitais.
-  <br>
-  🤖 Criação de bots, automações e integrações com IA.
-  <br>
-  🚀 Cofundador da K&G Nexus, empresa de tecnologia e inovação.
-  <br>
-  🧠 Sempre explorando novas tecnologias e desenvolvendo novas ideias.
-</p>
+  ## Áreas de Atuação:
+
+- 🌐 Desenvolvimento Web e Sistemas
+- 🤖 Inteligência Artificial e Integrações
+- ⚙️ Automações e Otimização de Processos
+- 💬 Desenvolvimento de Bots para Discord
+- 🎨 Design e Identidade Visual
+- 🎮 Desenvolvimento de experiências para jogos
 
 ## Linguagens:
 
@@ -36,15 +36,6 @@
 ## Ferramentas e Tecnologias:
 
 [![My Skills](https://skillicons.dev/icons?i=git,github,windows,linux,gcp,vercel,postman)](https://skillicons.dev)
-
-## Áreas de Atuação:
-
-- 🌐 Desenvolvimento Web e Sistemas
-- 🤖 Inteligência Artificial e Integrações
-- ⚙️ Automações e Otimização de Processos
-- 💬 Desenvolvimento de Bots para Discord
-- 🎨 Design e Identidade Visual
-- 🎮 Desenvolvimento de experiências para Roblox
 
 ## Projetos em Destaque:
 
