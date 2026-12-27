@@ -35,7 +35,7 @@
 
 ## Ferramentas e Tecnologias:
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,linux,gcp,vercel,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github,windows,linux,gcp,vercel,postman)](https://skillicons.dev)
 
 ## Áreas de Atuação:
 
@@ -58,6 +58,7 @@
 
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/SEUUSUARIO)
 [![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/)
+[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:kauan.042.zz@gmail.com)
 
 ---
 
