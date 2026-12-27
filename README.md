@@ -12,7 +12,7 @@
 ---
 
 <p align="left">
-  ## Áreas de Atuação:
+  Áreas de Atuação:
 
 - 🌐 Desenvolvimento Web e Sistemas
 - 🤖 Inteligência Artificial e Integrações
