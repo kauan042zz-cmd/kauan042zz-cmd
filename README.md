@@ -12,6 +12,7 @@
 ---
 
 <p align="left">
+  
 - 🌐 Desenvolvimento Web e Sistemas
 - 🤖 Inteligência Artificial e Integrações
 - ⚙️ Automações e Otimização de Processos
