@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**kauan042zz-cmd/kauan042zz-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Olá, Eu sou o Kauan 👨‍💻</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  Desenvolvedor Full Stack & Especialista em IA
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<p align="left">
+  💻 Desenvolvedor de sites, bots e automações.
+  <br>
+  🚀 Especialidades: Desenvolvimento Web, Automação,
+  Bots e Inteligência Artificial.
+</p>
+
+## Linguagens:
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,python,java,lua)](https://skillicons.dev)
+
+## Frameworks Web e Bibliotecas:
+
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,nodejs,express)](https://skillicons.dev)
+
+## Bancos de Dados:
+
+[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase)](https://skillicons.dev)
+
+## Ferramentas e Tecnologias:
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,linux,gcp,vercel,postman)](https://skillicons.dev)
+
+## Entre em contato comigo:
+
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/SEUUSUARIO)
