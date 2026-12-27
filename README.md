@@ -35,7 +35,7 @@
 
 ## Ferramentas e Tecnologias:
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,windows,linux,gcp,vercel,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github,windows,linux,gcp,vercel,postman)] (https://skillicons.dev)
 
 ## Áreas de Atuação:
 
