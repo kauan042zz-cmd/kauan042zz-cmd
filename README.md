@@ -1,8 +1,8 @@
 
-<h1 align="center">Olá! 👋 Eu sou o Kauan</h1>
+<h1 align="center">Olá 👋, Eu sou o Kauan</h1>
 
 <h3 align="center">
-  Desenvolvedor | Empreendedor | Entusiasta de Tecnologia e IA
+  Desenvolvedor Full Stack | Empreendedor | Entusiasta de IA
 </h3>
 
 <p align="center">
@@ -11,51 +11,53 @@
 
 ---
 
-### Sobre mim
+<p align="left">
+  💻 Desenvolvimento de sites, sistemas e soluções digitais.
+  <br>
+  🤖 Criação de bots, automações e integrações com IA.
+  <br>
+  🚀 Cofundador da K&G Nexus, empresa de tecnologia e inovação.
+  <br>
+  🧠 Sempre explorando novas tecnologias e desenvolvendo novas ideias.
+</p>
 
-- 💻 Atuação com desenvolvimento de soluções digitais, sites e sistemas.
-- 🤖 Interesse em inteligência artificial, automação e desenvolvimento de bots.
-- ⚙️ Criação e personalização de bots para Discord.
-- 🚀 Cofundador da K&G Nexus, empresa voltada à tecnologia e inovação.
-- 🧠 Sempre explorando novas tecnologias e aprimorando minhas habilidades.
+## Linguagens:
 
-### Áreas de atuação
+[![My Skills](https://skillicons.dev/icons?i=js,ts,python,java,lua)](https://skillicons.dev)
 
-- 🌐 Desenvolvimento Web
-- 🤖 Inteligência Artificial
-- ⚙️ Automações e integrações
+## Frameworks Web e Bibliotecas:
+
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,nodejs,express)](https://skillicons.dev)
+
+## Bancos de Dados:
+
+[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase)](https://skillicons.dev)
+
+## Ferramentas e Tecnologias:
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,linux,gcp,vercel,postman)](https://skillicons.dev)
+
+## Áreas de Atuação:
+
+- 🌐 Desenvolvimento Web e Sistemas
+- 🤖 Inteligência Artificial e Integrações
+- ⚙️ Automações e Otimização de Processos
 - 💬 Desenvolvimento de Bots para Discord
 - 🎨 Design e Identidade Visual
-- 🕹️ Desenvolvimento de experiências para Roblox
+- 🎮 Desenvolvimento de experiências para Roblox
 
-### Projetos em destaque
+## Projetos em Destaque:
 
-- **K&G Nexus** — Soluções digitais, desenvolvimento de sites, bots e automações.
-  [Acessar projeto](https://kgnexus.com.br/)
+- **K&G Nexus** — Desenvolvimento de sites, sistemas, bots, automações e soluções digitais.
+  - https://kgnexus.com.br/
 
-- **Eureka Project** — Sistema de gestão e administração voltado ao segmento de restaurantes.
-  *Em desenvolvimento.*
+- **Eureka Project** — Sistema de gestão e administração desenvolvido para o segmento de restaurantes.
+  - Em desenvolvimento.
 
-### Tecnologias e interesses
+## Entre em contato comigo:
 
-<p>
-  <img src="https://img.shields.io/badge/Desenvolvimento_Web-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Inteligência_Artificial-111111?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Discord_Bots-111111?style=for-the-badge&logo=discord&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Automação-111111?style=for-the-badge&logo=zapier&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
-
-### Entre em contato
-
-<p>
-  <a href="https://github.com/SEUUSUARIO">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://kgnexus.com.br/">
-    <img src="https://img.shields.io/badge/K%26G_Nexus-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-</p>
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/SEUUSUARIO)
+[![Discord](https://skillicons.dev/icons?i=discord)](https://discord.com/)
 
 ---
 
